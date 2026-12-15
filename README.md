@@ -1,30 +1,25 @@
-# Dublaj Odası
+# Dublaj Odası (Linux Fork)
 
-Arkadaşlarınla bir video sahnesini birlikte seslendirmek için site. Kendi bilgisayarında çalışır, arkadaşların gönderdiğin linkten girer. Hesap gerekmez.
+Tarayıcı üzerinden ortak video izleme, ses kaydı ve dublaj yapmayı sağlayan **Dublaj Odası** uygulamasının Linux sistemlere uyarlanmış sürümüdür.
 
-## Özellikler
-- 2-12 kişilik odalar, davet linki
-- Konuşmaları ses dalgasından otomatik bulma, replik paylaşma
-- Tarayıcıdan mikrofonla kayıt
-- Dublajlı izleme ve videoyu `.webm` olarak indirme
-- İsteğe bağlı otomatik altyazı (Whisper, kendi bilgisayarında)
+## Gereksinimler
 
-## Kurulum
-Yeşil **Code** düğmesi → **Download ZIP** ile indir ve bir klasöre çıkar.
+* **Node.js** (v18 veya üzeri önerilir) ve **npm**
+* **cloudflared** *(İsteğe bağlı — arkadaşlarınla dış ağ üzerinden link paylaşmak için gerekir)*
 
-**Windows**
-1. `KURULUM.bat`'a çift tıkla (bir kere yeterli).
-2. Masaüstündeki **Dublaj Başlat**'a çift tıkla.
+### Dağıtıma Göre Paket Kurulumu
 
-**Linux** (henüz denenmedi)
-```bash
-bash kurulum.sh   # bir kere
-bash baslat.sh    # her seferinde
-```
+**Arch Linux / CachyOS:**
+sudo pacman -S nodejs npm cloudflared
 
-## Kullanım
-1. Site sende `http://localhost:8787` adresinde açılır.
-2. 1-2 dakika sonra pencerede arkadaşların için bir link çıkar (Cloudflare Tunnel).
-3. Odayı kur, videoyu yükle, **Davet linkini kopyala** ile arkadaşlarına at.
+**Ubuntu / Debian**
+sudo apt update && sudo apt install -y nodejs npm
+"cloudflared kurulumu için resmi Cloudflare deposu veya .deb paketi kullanılabilir"
 
-Pencere açık kaldıkça site çalışır, link her açılışta değişir. Videolar ve kayıtlar siteyi açan kişinin bilgisayarında, `data/` klasöründe durur.
+**Fedora**
+sudo dnf install nodejs npm
+
+### Kurulum ve Çalıştırma
+1.Depoyu Klonla veya zip dosyasını bir klaöre çıkar:
+git clone 
+cd dublaj-odasi
