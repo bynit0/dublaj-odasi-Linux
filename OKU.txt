@@ -1,0 +1,20 @@
+﻿DUBLAJ ODASI
+
+--- WINDOWS ---
+1) Bu klasörü bir yere çıkar (örn. Belgeler). Zip'in içinden çalıştırma.
+2) KURULUM.bat'a çift tıkla. Bir kere yeterli.
+   Windows uyarı verirse: Ek bilgi > Yine de çalıştır.
+3) Masaüstündeki "Dublaj Başlat"a çift tıkla.
+
+--- LINUX ---
+1) Zip'i çıkar, klasörde sağ tık > "Terminalde aç".
+2) Bir kere:   bash kurulum.sh      (şifre isterse kendi kullanıcı şifren)
+3) Her seferinde:   bash baslat.sh
+
+--- SONRA (ikisinde de) ---
+- Site sende hemen açılır (http://localhost:8787).
+- 1-2 dakika sonra pencerede "ARKADAŞLARIN İÇİN LİNK" çıkar.
+- Odayı kur, videoyu yükle, odadaki "Davet linkini kopyala" ile arkadaşlarına at.
+- Pencere açık kaldıkça site çalışır. Kapatınca biter. Her açılışta link değişir.
+- Ses kaydı için tarayıcı mikrofon izni ister: İzin ver.
+- Odalar ve kayıtlar siteyi kim açtıysa onun bilgisayarında durur (data klasörü).

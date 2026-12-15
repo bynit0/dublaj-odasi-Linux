@@ -1,0 +1,9 @@
+node_modules/
+data/
+dagitim/
+.venv/
+cloudflared
+cloudflared.exe
+*.log
+# Kişisel Obsidian notu
+Dublaj Odas*.md
