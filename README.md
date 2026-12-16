@@ -31,7 +31,7 @@ sudo dnf install nodejs npm
 
 1. Depoyu klonla veya zip dosyasını bir klasöre çıkar:
    ```bash
-   git clone <REPO_LINKIN>
+   git clone https://github.com/bynit0/dublaj-odasi-Linux
    cd dublaj-odasi
    ```
 
